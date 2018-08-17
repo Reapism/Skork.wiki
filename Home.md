@@ -2,7 +2,10 @@
 
 Here you will find all the details regarding every keyword, function, operators, etc. in Skork.
 
+***
+
 Example:
+
 `
 Sprite s; //creates a sprite called 's'
 `
