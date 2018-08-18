@@ -6,7 +6,7 @@ The loop can be used to iterate code statement(s) n times. (where n represents
 an integer of any valid value.)
 
 **Note: ** _The squiggly brackets `{` `}` are required even if you're only using
-one line._
+one code statement in the body._
 
 ***
 Example: 
