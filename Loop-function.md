@@ -18,7 +18,9 @@ This does not include a loop control variable.
 
 
 `int x = 0;`
+
 `int y = 10;`
+
 `sprite s;`
 
 `// animation for s`
