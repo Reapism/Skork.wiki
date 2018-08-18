@@ -16,8 +16,8 @@ to y exclusive. (10 times in this example.)
 
 This does not include a loop control variable.
 
-`
-int x = 0;
+
+`int x = 0;
 int y = 10;
 sprite s;
 
