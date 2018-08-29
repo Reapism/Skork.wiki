@@ -3,7 +3,9 @@
 The who function is one of many built in functions from the Skork library.
 The who function prints various information about an object or variable.
 
-Example:
+Example using the [Sprite](https://github.com/Reapism/Skork/wiki/Sprite):
+
+
 
 `Sprite s;
 who(s); // prints information on s`
