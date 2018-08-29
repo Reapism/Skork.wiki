@@ -9,6 +9,8 @@ an integer of any valid value.)
 one code statement in the body._
 
 ***
+
+
 Example: 
 
 Loop function that's primitive, just loops from inclusive x
@@ -36,10 +38,11 @@ This does not include a loop control variable.
 
 `}`
 
+***
+
 Example:
 
 Loop function using a loop control variable created dynamically.
-
 
 `int x = 0;`
 
