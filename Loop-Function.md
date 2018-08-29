@@ -25,10 +25,15 @@ This does not include a loop control variable.
 
 `// animation for s`
 `loop(x->y) {`
+
    `s.left();`
+
    `s.right(2);`
+
    `s.up(2);`
+
    `s.down();`
+
 `}`
 
 Example:
